@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>La niña y el gallo en el país de Sadam</title>
+      <description>Rebelión · Cultura — https://rebelion.org/la-nina-y-el-gallo-en-el-pais-de-sadam/</description>
+      <link>https://rebelion.org/la-nina-y-el-gallo-en-el-pais-de-sadam/</link>
+      <guid isPermaLink="false">d3852cb9b8a0041d</guid>
+      <pubDate>Wed, 02 Dec 2026 10:56:38 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/d3852cb9b8a0041d.mp3" length="1443456" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>«Es imposible no opinar cuando uno escribe… lo que no hay que ser es mentirosos»</title>
+      <description>Rebelión · Cultura — https://rebelion.org/es-imposible-no-opinar-cuando-uno-escribe-lo-que-no-hay-que-ser-es-mentirosos/</description>
+      <link>https://rebelion.org/es-imposible-no-opinar-cuando-uno-escribe-lo-que-no-hay-que-ser-es-mentirosos/</link>
+      <guid isPermaLink="false">7542d979ce8209be</guid>
+      <pubDate>Wed, 02 Dec 2026 10:55:32 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/7542d979ce8209be.mp3" length="4267584" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La inocencia convertida en chiquero</title>
       <description>Rebelión · Cultura — https://rebelion.org/la-inocencia-convertida-en-chiquero/</description>
       <link>https://rebelion.org/la-inocencia-convertida-en-chiquero/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">507b18473a078ed5</guid>
       <pubDate>Sat, 07 Nov 2026 17:47:23 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/507b18473a078ed5.mp3" length="5245776" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Alfonso Sastre 100</title>
-      <description>Rebelión · Cultura — https://rebelion.org/alfonso-sastre-100-exposiciones-presentacion-de-un-libro-lectura-dramatizada-y-acto-de-homenaje-para-reivindicar-su-legado-artistico/</description>
-      <link>https://rebelion.org/alfonso-sastre-100-exposiciones-presentacion-de-un-libro-lectura-dramatizada-y-acto-de-homenaje-para-reivindicar-su-legado-artistico/</link>
-      <guid isPermaLink="false">65906249a4f711b4</guid>
-      <pubDate>Sat, 07 Nov 2026 17:45:48 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/65906249a4f711b4.mp3" length="2423952" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El color negro es un signo</title>
-      <description>Rebelión · Cultura — https://rebelion.org/el-color-negro-es-un-signo/</description>
-      <link>https://rebelion.org/el-color-negro-es-un-signo/</link>
-      <guid isPermaLink="false">2d975364dd036314</guid>
-      <pubDate>Fri, 06 Nov 2026 19:34:39 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/2d975364dd036314.mp3" length="13553280" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
