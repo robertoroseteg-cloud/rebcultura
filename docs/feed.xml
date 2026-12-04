@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Pasar por tonto es la mejor forma de ser listo</title>
+      <description>Rebelión · Cultura — https://rebelion.org/pasar-por-tonto-es-la-mejor-forma-de-ser-listo/</description>
+      <link>https://rebelion.org/pasar-por-tonto-es-la-mejor-forma-de-ser-listo/</link>
+      <guid isPermaLink="false">7c2210221b46fd01</guid>
+      <pubDate>Fri, 04 Dec 2026 20:55:21 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/7c2210221b46fd01.mp3" length="8565408" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La niña y el gallo en el país de Sadam</title>
       <description>Rebelión · Cultura — https://rebelion.org/la-nina-y-el-gallo-en-el-pais-de-sadam/</description>
       <link>https://rebelion.org/la-nina-y-el-gallo-en-el-pais-de-sadam/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">59715d64ec92cac9</guid>
       <pubDate>Mon, 09 Nov 2026 22:23:17 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/59715d64ec92cac9.mp3" length="1879776" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El lúcido siglo de John Berger</title>
-      <description>Rebelión · Cultura — https://rebelion.org/el-lucido-siglo-de-john-berger/</description>
-      <link>https://rebelion.org/el-lucido-siglo-de-john-berger/</link>
-      <guid isPermaLink="false">507b18473a078ed5</guid>
-      <pubDate>Sat, 07 Nov 2026 17:47:23 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/507b18473a078ed5.mp3" length="5245776" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
