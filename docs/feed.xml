@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Las profundidades ocultas de un diario</title>
+      <description>Rebelión · Cultura — https://rebelion.org/las-profundidades-ocultas-de-un-diario/</description>
+      <link>https://rebelion.org/las-profundidades-ocultas-de-un-diario/</link>
+      <guid isPermaLink="false">5dbe2e9200cbb29e</guid>
+      <pubDate>Tue, 08 Dec 2026 23:37:47 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/5dbe2e9200cbb29e.mp3" length="6820416" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Amor, revolución, plusvalía y relaciones de producción</title>
       <description>Rebelión · Cultura — https://rebelion.org/amor-revolucion-plusvalia-y-relaciones-de-produccion/</description>
       <link>https://rebelion.org/amor-revolucion-plusvalia-y-relaciones-de-produccion/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">8cc4b18f4c466336</guid>
       <pubDate>Thu, 12 Nov 2026 19:56:45 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/8cc4b18f4c466336.mp3" length="2976192" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Entre hambre y franquismo el sueño del triunfo…</title>
-      <description>Rebelión · Cultura — https://rebelion.org/entre-hambre-y-franquismo-el-sueno-del-triunfo/</description>
-      <link>https://rebelion.org/entre-hambre-y-franquismo-el-sueno-del-triunfo/</link>
-      <guid isPermaLink="false">c56aa64d039639f1</guid>
-      <pubDate>Wed, 11 Nov 2026 19:40:27 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/c56aa64d039639f1.mp3" length="8530704" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
