@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>«Réquiem por Gaza»</title>
+      <description>Rebelión · Cultura — https://rebelion.org/requiem-por-gaza-2/</description>
+      <link>https://rebelion.org/requiem-por-gaza-2/</link>
+      <guid isPermaLink="false">b3a56f08bef89b1e</guid>
+      <pubDate>Fri, 11 Dec 2026 05:55:26 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/b3a56f08bef89b1e.mp3" length="6440544" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Las profundidades ocultas de un diario</title>
       <description>Rebelión · Cultura — https://rebelion.org/las-profundidades-ocultas-de-un-diario/</description>
       <link>https://rebelion.org/las-profundidades-ocultas-de-un-diario/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">3712cc34127d1c47</guid>
       <pubDate>Thu, 12 Nov 2026 19:57:26 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/3712cc34127d1c47.mp3" length="1554192" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>«Naza», militares israelíes confiesan cómo exterminan palestinos</title>
-      <description>Rebelión · Cultura — https://rebelion.org/naza-militares-israelies-confiesan-como-exterminan-palestinos/</description>
-      <link>https://rebelion.org/naza-militares-israelies-confiesan-como-exterminan-palestinos/</link>
-      <guid isPermaLink="false">8cc4b18f4c466336</guid>
-      <pubDate>Thu, 12 Nov 2026 19:56:45 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/8cc4b18f4c466336.mp3" length="2976192" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
