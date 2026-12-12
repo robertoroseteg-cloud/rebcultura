@@ -8,6 +8,30 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>«La historia de Palestina es de lucha, vida y esperanza, no sólo de horror colonial»</title>
+      <description>Rebelión · Cultura — https://rebelion.org/la-historia-de-palestina-es-de-lucha-vida-y-esperanza-no-solo-de-horror-colonial/</description>
+      <link>https://rebelion.org/la-historia-de-palestina-es-de-lucha-vida-y-esperanza-no-solo-de-horror-colonial/</link>
+      <guid isPermaLink="false">f0302954ce879aff</guid>
+      <pubDate>Sat, 12 Dec 2026 06:09:17 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/f0302954ce879aff.mp3" length="4693104" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Tirano Banderas , una lectura para nuestro tiempo</title>
+      <description>Rebelión · Cultura — https://rebelion.org/tirano-banderas-una-lectura-para-nuestro-tiempo/</description>
+      <link>https://rebelion.org/tirano-banderas-una-lectura-para-nuestro-tiempo/</link>
+      <guid isPermaLink="false">421a59d76c37591a</guid>
+      <pubDate>Sat, 12 Dec 2026 06:07:10 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/421a59d76c37591a.mp3" length="3125808" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Palacio de Justicia, el más flagrante caso de terrorismo de Estado</title>
+      <description>Rebelión · Cultura — https://rebelion.org/palacio-de-justicia-el-mas-flagrante-caso-de-terrorismo-de-estado/</description>
+      <link>https://rebelion.org/palacio-de-justicia-el-mas-flagrante-caso-de-terrorismo-de-estado/</link>
+      <guid isPermaLink="false">6dd3361873e2cd0d</guid>
+      <pubDate>Sat, 12 Dec 2026 06:05:37 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/6dd3361873e2cd0d.mp3" length="24044256" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>«Réquiem por Gaza»</title>
       <description>Rebelión · Cultura — https://rebelion.org/requiem-por-gaza-2/</description>
       <link>https://rebelion.org/requiem-por-gaza-2/</link>
@@ -142,30 +166,6 @@
       <guid isPermaLink="false">19ce40eac5ba1b6e</guid>
       <pubDate>Mon, 16 Nov 2026 22:06:49 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/19ce40eac5ba1b6e.mp3" length="7664832" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Los dioses indígenas del Ecuador</title>
-      <description>Rebelión · Cultura — https://rebelion.org/los-dioses-indigenas-del-ecuador/</description>
-      <link>https://rebelion.org/los-dioses-indigenas-del-ecuador/</link>
-      <guid isPermaLink="false">044ee9bf38e9c994</guid>
-      <pubDate>Sat, 14 Nov 2026 18:10:54 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/044ee9bf38e9c994.mp3" length="9320544" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Muchas más que 100 (I)</title>
-      <description>Rebelión · Cultura — https://rebelion.org/muchas-mas-que-100-i/</description>
-      <link>https://rebelion.org/muchas-mas-que-100-i/</link>
-      <guid isPermaLink="false">42d3ba92e0d30608</guid>
-      <pubDate>Sat, 14 Nov 2026 18:09:01 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/42d3ba92e0d30608.mp3" length="11383920" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>¿Cómo sobreviven los oficios tradicionales palestinos?</title>
-      <description>Rebelión · Cultura — https://rebelion.org/como-sobreviven-los-oficios-tradicionales-palestinos/</description>
-      <link>https://rebelion.org/como-sobreviven-los-oficios-tradicionales-palestinos/</link>
-      <guid isPermaLink="false">3712cc34127d1c47</guid>
-      <pubDate>Thu, 12 Nov 2026 19:57:26 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/3712cc34127d1c47.mp3" length="1554192" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
