@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Juventud y mundo laboral, de la asfixia al ahogo</title>
+      <description>Rebelión · Cultura — https://rebelion.org/juventud-y-mundo-laboral-de-la-axfisia-al-ahogo/</description>
+      <link>https://rebelion.org/juventud-y-mundo-laboral-de-la-axfisia-al-ahogo/</link>
+      <guid isPermaLink="false">c9082a29641e3208</guid>
+      <pubDate>Wed, 16 Dec 2026 05:58:26 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/c9082a29641e3208.mp3" length="1735200" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>«La historia de Palestina es de lucha, vida y esperanza, no sólo de horror colonial»</title>
       <description>Rebelión · Cultura — https://rebelion.org/la-historia-de-palestina-es-de-lucha-vida-y-esperanza-no-solo-de-horror-colonial/</description>
       <link>https://rebelion.org/la-historia-de-palestina-es-de-lucha-vida-y-esperanza-no-solo-de-horror-colonial/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">460ec8365dc415ac</guid>
       <pubDate>Wed, 18 Nov 2026 20:33:51 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/460ec8365dc415ac.mp3" length="2867904" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Muchísimas más que 100 (II)</title>
-      <description>Rebelión · Cultura — https://rebelion.org/muchisimas-mas-que-100-ii/</description>
-      <link>https://rebelion.org/muchisimas-mas-que-100-ii/</link>
-      <guid isPermaLink="false">19ce40eac5ba1b6e</guid>
-      <pubDate>Mon, 16 Nov 2026 22:06:49 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/19ce40eac5ba1b6e.mp3" length="7664832" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
