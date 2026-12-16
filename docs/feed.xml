@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>La Transición española vista por diferentes autores/as</title>
+      <description>Rebelión · Cultura — https://rebelion.org/la-transicion-espanola-vista-por-diferentes-autores-as/</description>
+      <link>https://rebelion.org/la-transicion-espanola-vista-por-diferentes-autores-as/</link>
+      <guid isPermaLink="false">2c9bebad65ec2d8b</guid>
+      <pubDate>Wed, 16 Dec 2026 21:06:05 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/2c9bebad65ec2d8b.mp3" length="1271376" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Juventud y mundo laboral, de la asfixia al ahogo</title>
       <description>Rebelión · Cultura — https://rebelion.org/juventud-y-mundo-laboral-de-la-axfisia-al-ahogo/</description>
       <link>https://rebelion.org/juventud-y-mundo-laboral-de-la-axfisia-al-ahogo/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">7506bc06d2d3b773</guid>
       <pubDate>Thu, 19 Nov 2026 20:40:15 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/7506bc06d2d3b773.mp3" length="2389536" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Artículos y reseñas contra la alienación del capital</title>
-      <description>Rebelión · Cultura — https://rebelion.org/articulos-y-resenas-contra-la-alienacion-del-capital/</description>
-      <link>https://rebelion.org/articulos-y-resenas-contra-la-alienacion-del-capital/</link>
-      <guid isPermaLink="false">460ec8365dc415ac</guid>
-      <pubDate>Wed, 18 Nov 2026 20:33:51 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/460ec8365dc415ac.mp3" length="2867904" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
