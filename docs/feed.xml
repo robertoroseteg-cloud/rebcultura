@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>El cine como arte, creación, realizado con principios y con criterio</title>
+      <description>Rebelión · Cultura — https://rebelion.org/el-cine-como-arte-creacion-realizado-con-principios-y-con-criterio/</description>
+      <link>https://rebelion.org/el-cine-como-arte-creacion-realizado-con-principios-y-con-criterio/</link>
+      <guid isPermaLink="false">bba0fc01167e0221</guid>
+      <pubDate>Thu, 17 Dec 2026 17:56:38 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/bba0fc01167e0221.mp3" length="1799424" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La Transición española vista por diferentes autores/as</title>
       <description>Rebelión · Cultura — https://rebelion.org/la-transicion-espanola-vista-por-diferentes-autores-as/</description>
       <link>https://rebelion.org/la-transicion-espanola-vista-por-diferentes-autores-as/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">be103c5062be9cfd</guid>
       <pubDate>Fri, 20 Nov 2026 20:23:56 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/be103c5062be9cfd.mp3" length="3160944" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Tiempos nuevos y nuevas oportunidades</title>
-      <description>Rebelión · Cultura — https://rebelion.org/tiempos-nuevos-y-nuevas-oportunidades/</description>
-      <link>https://rebelion.org/tiempos-nuevos-y-nuevas-oportunidades/</link>
-      <guid isPermaLink="false">7506bc06d2d3b773</guid>
-      <pubDate>Thu, 19 Nov 2026 20:40:15 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/7506bc06d2d3b773.mp3" length="2389536" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
