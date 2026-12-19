@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Descartes frente al algoritmo</title>
+      <description>Rebelión · Cultura — https://rebelion.org/descartes-frente-al-algoritmo/</description>
+      <link>https://rebelion.org/descartes-frente-al-algoritmo/</link>
+      <guid isPermaLink="false">a7a6122c60f0a567</guid>
+      <pubDate>Sat, 19 Dec 2026 17:08:13 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/a7a6122c60f0a567.mp3" length="2093184" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La bofetada de Anne Carson a los poderosos que presumen ser salvadores de la humanidad</title>
       <description>Rebelión · Cultura — https://rebelion.org/la-bofetada-de-anne-carson-a-los-poderosos-que-presumen-ser-salvadores-de-la-humanidad/</description>
       <link>https://rebelion.org/la-bofetada-de-anne-carson-a-los-poderosos-que-presumen-ser-salvadores-de-la-humanidad/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">230ba371ba85690d</guid>
       <pubDate>Mon, 23 Nov 2026 23:57:31 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/230ba371ba85690d.mp3" length="2710800" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Andrés Bello y la maravillosa locura de la palabra</title>
-      <description>Rebelión · Cultura — https://rebelion.org/andres-bello-y-la-maravillosa-locura-de-la-palabra/</description>
-      <link>https://rebelion.org/andres-bello-y-la-maravillosa-locura-de-la-palabra/</link>
-      <guid isPermaLink="false">2c4832929346e8fc</guid>
-      <pubDate>Mon, 23 Nov 2026 23:56:43 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/2c4832929346e8fc.mp3" length="4790736" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
