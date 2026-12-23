@@ -1,5 +1,14 @@
 [
   {
+    "id": "c4c8811402a2101d",
+    "titulo": "Elogio del filósofo curioso",
+    "fuente": "Rebelión · Cultura",
+    "enlace": "https://rebelion.org/elogio-del-filosofo-curioso/",
+    "archivo": "c4c8811402a2101d.mp3",
+    "bytes": 11576448,
+    "timestamp": 1798052845
+  },
+  {
     "id": "a7a6122c60f0a567",
     "titulo": "Descartes frente al algoritmo",
     "fuente": "Rebelión · Cultura",
@@ -169,14 +178,5 @@
     "archivo": "377aac4dd7675fad.mp3",
     "bytes": 2756016,
     "timestamp": 1795643035
-  },
-  {
-    "id": "230ba371ba85690d",
-    "titulo": "La década de la subversión revolucionaria",
-    "fuente": "Rebelión · Cultura",
-    "enlace": "https://rebelion.org/la-decada-de-la-subversion-revolucionaria/",
-    "archivo": "230ba371ba85690d.mp3",
-    "bytes": 2710800,
-    "timestamp": 1795478251
   }
 ]

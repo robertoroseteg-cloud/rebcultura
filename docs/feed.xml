@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Elogio del filósofo curioso</title>
+      <description>Rebelión · Cultura — https://rebelion.org/elogio-del-filosofo-curioso/</description>
+      <link>https://rebelion.org/elogio-del-filosofo-curioso/</link>
+      <guid isPermaLink="false">c4c8811402a2101d</guid>
+      <pubDate>Wed, 23 Dec 2026 19:07:25 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/c4c8811402a2101d.mp3" length="11576448" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Descartes frente al algoritmo</title>
       <description>Rebelión · Cultura — https://rebelion.org/descartes-frente-al-algoritmo/</description>
       <link>https://rebelion.org/descartes-frente-al-algoritmo/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">377aac4dd7675fad</guid>
       <pubDate>Wed, 25 Nov 2026 21:43:55 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/377aac4dd7675fad.mp3" length="2756016" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La década de la subversión revolucionaria</title>
-      <description>Rebelión · Cultura — https://rebelion.org/la-decada-de-la-subversion-revolucionaria/</description>
-      <link>https://rebelion.org/la-decada-de-la-subversion-revolucionaria/</link>
-      <guid isPermaLink="false">230ba371ba85690d</guid>
-      <pubDate>Mon, 23 Nov 2026 23:57:31 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/230ba371ba85690d.mp3" length="2710800" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
