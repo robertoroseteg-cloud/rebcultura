@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>La guillotina de Zuckerberg</title>
+      <description>Rebelión · Cultura — https://rebelion.org/la-guillotina-de-zuckerberg/</description>
+      <link>https://rebelion.org/la-guillotina-de-zuckerberg/</link>
+      <guid isPermaLink="false">42f6ce93d2500167</guid>
+      <pubDate>Thu, 24 Dec 2026 18:45:32 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/42f6ce93d2500167.mp3" length="1464768" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Elogio del filósofo curioso</title>
       <description>Rebelión · Cultura — https://rebelion.org/elogio-del-filosofo-curioso/</description>
       <link>https://rebelion.org/elogio-del-filosofo-curioso/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">f5132cbc195ba61b</guid>
       <pubDate>Wed, 25 Nov 2026 21:45:08 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/f5132cbc195ba61b.mp3" length="2850912" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Los genocidas de Gaza, materia para la Historia</title>
-      <description>Rebelión · Cultura — https://rebelion.org/los-genocidas-de-gaza-materia-para-la-historia/</description>
-      <link>https://rebelion.org/los-genocidas-de-gaza-materia-para-la-historia/</link>
-      <guid isPermaLink="false">377aac4dd7675fad</guid>
-      <pubDate>Wed, 25 Nov 2026 21:43:55 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/377aac4dd7675fad.mp3" length="2756016" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
