@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>El latir del continente africano</title>
+      <description>Rebelión · Cultura — https://rebelion.org/el-latir-del-continente-africano/</description>
+      <link>https://rebelion.org/el-latir-del-continente-africano/</link>
+      <guid isPermaLink="false">823f7887ddb8148f</guid>
+      <pubDate>Tue, 29 Dec 2026 20:03:15 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/823f7887ddb8148f.mp3" length="2828016" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>La importancia de recordar con amor</title>
+      <description>Rebelión · Cultura — https://rebelion.org/la-importancia-de-recordar-con-amor/</description>
+      <link>https://rebelion.org/la-importancia-de-recordar-con-amor/</link>
+      <guid isPermaLink="false">c2bc2cfc215e5ce2</guid>
+      <pubDate>Tue, 29 Dec 2026 20:01:29 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/c2bc2cfc215e5ce2.mp3" length="9832176" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Contra la barbarie, la Nakba ininterrumpida y la manipulación histórica</title>
       <description>Rebelión · Cultura — https://rebelion.org/contra-la-barbarie-la-nakba-ininterrumpida-y-la-manipulacion-historica/</description>
       <link>https://rebelion.org/contra-la-barbarie-la-nakba-ininterrumpida-y-la-manipulacion-historica/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">615c9dbbbbff775d</guid>
       <pubDate>Fri, 27 Nov 2026 21:24:35 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/615c9dbbbbff775d.mp3" length="11748096" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Reseñas de dos libros del maestro Sacristán</title>
-      <description>Rebelión · Cultura — https://rebelion.org/resenas-sobre-dos-libros-del-maestro-sacristan/</description>
-      <link>https://rebelion.org/resenas-sobre-dos-libros-del-maestro-sacristan/</link>
-      <guid isPermaLink="false">d9200e9b60e6e6a8</guid>
-      <pubDate>Thu, 26 Nov 2026 21:41:38 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/d9200e9b60e6e6a8.mp3" length="21445920" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Ocurrió en octubre</title>
-      <description>Rebelión · Cultura — https://rebelion.org/ocurrio-en-octubre/</description>
-      <link>https://rebelion.org/ocurrio-en-octubre/</link>
-      <guid isPermaLink="false">27b9bb76655cb7d3</guid>
-      <pubDate>Thu, 26 Nov 2026 21:34:35 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebcultura/episodios/27b9bb76655cb7d3.mp3" length="3317760" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
